@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: barberia-api
+    env: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    autoDeploy: true
+    envVars:
+      - key: TZ
+        value: America/Costa_Rica
+
